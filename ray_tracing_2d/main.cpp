@@ -2,6 +2,8 @@
 #include <vector>
 #include <ctime>
 #include "globals.h"
+#include <cmath>
+
 int main() {
 	srand(time(0));
 	sf::RenderWindow window(sf::VideoMode(640, 480), "ray_tracing");
